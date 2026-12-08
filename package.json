@@ -1,0 +1,14 @@
+{
+  "name": "hackverse-bhopal",
+  "private": true,
+  "engines": {
+    "node": ">=22"
+  },
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
+  "scripts": {
+    "build": "npm run build --workspace learning-buddy-frontend"
+  }
+}

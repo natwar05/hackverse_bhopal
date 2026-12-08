@@ -3,6 +3,7 @@ const path = require('path');
 const mongoose = require('mongoose');
 
 let memoryServer = null;
+let connectionPromise = null;
 
 /**
  * Connects the Express server to MongoDB using Mongoose.
@@ -11,6 +12,23 @@ let memoryServer = null;
  * so beginners can run the full MERN stack immediately.
  */
 async function connectDB() {
+  if (mongoose.connection.readyState === 1) {
+    return mongoose.connection;
+  }
+
+  if (connectionPromise) {
+    return connectionPromise;
+  }
+
+  connectionPromise = connectWithFallback().catch((error) => {
+    connectionPromise = null;
+    throw error;
+  });
+
+  return connectionPromise;
+}
+
+async function connectWithFallback() {
   const uri = process.env.MONGO_URI;
 
   if (!uri) {

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" fill="none">
+  <defs>
+    <linearGradient id="lbGrad" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2563EB" />
+      <stop offset="100%" stop-color="#7C3AED" />
+    </linearGradient>
+  </defs>
+  <rect width="40" height="40" rx="12" fill="url(#lbGrad)" />
+  <path
+    d="M12 14.5C12 13.12 13.12 12 14.5 12H19C19.55 12 20 12.45 20 13V27.5C20 27.5 18.2 26 14.5 26C13.12 26 12 25.1 12 23.72V14.5Z"
+    fill="white"
+    fill-opacity="0.95"
+  />
+  <path
+    d="M28 14.5C28 13.12 26.88 12 25.5 12H21C20.45 12 20 12.45 20 13V27.5C20 27.5 21.8 26 25.5 26C26.88 26 28 25.1 28 23.72V14.5Z"
+    fill="white"
+    fill-opacity="0.78"
+  />
+</svg>
